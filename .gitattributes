@@ -1,2 +1,5 @@
 models/*.dff filter=lfs diff=lfs merge=lfs -text
 models/*.txd filter=lfs diff=lfs merge=lfs -text
+
+/bozok_skin*.dff filter=lfs diff=lfs merge=lfs -text
+/bozok_skin*.txd filter=lfs diff=lfs merge=lfs -text
