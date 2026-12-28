@@ -6,3 +6,19 @@ models/bozok_snow_new.dff filter=lfs diff=lfs merge=lfs -text
 models/bozok_snow_new.txd filter=lfs diff=lfs merge=lfs -text
 *.dff filter=lfs diff=lfs merge=lfs -text
 *.txd filter=lfs diff=lfs merge=lfs -text
+
+# BOZOK yeni skinler - normal Git dosyalari
+models/bozok_skin20177.dff -filter -diff -merge -text
+models/bozok_skin20177.txd -filter -diff -merge -text
+models/bozok_skin20178.dff -filter -diff -merge -text
+models/bozok_skin20178.txd -filter -diff -merge -text
+models/bozok_skin20179.dff -filter -diff -merge -text
+models/bozok_skin20179.txd -filter -diff -merge -text
+models/bozok_skin20180.dff -filter -diff -merge -text
+models/bozok_skin20180.txd -filter -diff -merge -text
+models/bozok_skin20182.dff -filter -diff -merge -text
+models/bozok_skin20182.txd -filter -diff -merge -text
+models/bozok_skin20183.dff -filter -diff -merge -text
+models/bozok_skin20183.txd -filter -diff -merge -text
+models/bozok_skin20184.dff -filter -diff -merge -text
+models/bozok_skin20184.txd -filter -diff -merge -text
