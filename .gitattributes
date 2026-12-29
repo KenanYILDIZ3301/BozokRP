@@ -1,0 +1,2 @@
+models/*.dff filter=lfs diff=lfs merge=lfs -text
+models/*.txd filter=lfs diff=lfs merge=lfs -text
